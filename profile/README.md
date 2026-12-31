@@ -2,31 +2,42 @@
 
 # Jortan Studios
 
-A small independent studio. I build games, apps and watch faces, for PC, phones and watches.
+I build games, apps and watch faces. Here is what is out and what is coming.
 
-## Lift Off
+| | What it is | Runs on | Status |
+|---|---|---|---|
+| **Lift Off** | A retro watch face with a tiny space game inside | Garmin watches | **[Out now, free](https://apps.garmin.com/apps/9dc9f792-7065-4958-b59c-29ee83f96b62)** |
+| **Hoard: Kanis** | A top down action RPG in pixel art | PC | Building it |
+| **TapeDeck** | An app that turns a recording into notes | Windows | It works, not out yet |
 
-A Garmin watch face that looks like a 1980s sport watch, with a tiny space game inside. Your steps move the astronaut. Hit your step goal and the rocket leaves.
+## More about each one
 
-It has 8 color themes, no surprise trial and no unlock code. It isn't out yet.
+<details>
+<summary><b>Lift Off</b></summary>
 
-## Hoard: Kanis
+It looks like a 1980s sport watch. Your steps move the astronaut. Hit your step goal and the rocket leaves.
 
-A top down action RPG in pixel art, for PC.
+It has 8 color themes, no trial and no unlock code.
+
+</details>
+
+<details>
+<summary><b>Hoard: Kanis</b></summary>
 
 Seven scientists went down to survey a planet called Kanis 17, and then it went silent. From orbit the night side is black except for one light. That light is their lab. The Warden is the one who gets sent down to find out why.
 
-A Warden swears one Oath, and it's for life. The bosses are big, and the loot is worth going back for. Nobody sits the player down to explain the planet either. The story is found in the dark, in the wrong order, because that is how it would really go.
+A Warden swears one Oath, and it's for life. The bosses are big, and the loot is worth going back for.
 
-It isn't out yet.
+</details>
 
-## TapeDeck
+<details>
+<summary><b>TapeDeck</b></summary>
 
-A small Windows app that turns a recording into a Markdown note. Drop in an MP4 and it pulls out the decisions, the problems and the next steps, with the full transcript under them.
+Drop in an MP4 and it pulls out the decisions, the problems and the next steps, with the full transcript under them. It runs offline, so the recording never leaves the PC.
 
-It runs offline, so the recording never leaves the PC. A 5 minute recording takes about 26 seconds on mine. It only knows English, and it still gets names wrong sometimes.
+It only knows English, and it still gets names wrong sometimes.
 
-It isn't out yet.
+</details>
 
 ## Found a bug?
 
