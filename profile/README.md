@@ -20,6 +20,14 @@ A Warden swears one Oath, and it's for life. The bosses are big, and the loot is
 
 It isn't out yet.
 
+## TapeDeck
+
+A small Windows app that turns a recording into a Markdown note. Drop in an MP4 and it pulls out the decisions, the problems and the next steps, with the full transcript under them.
+
+It runs offline, so the recording never leaves the PC. A 5 minute recording takes about 26 seconds on mine. It only knows English, and it still gets names wrong sometimes.
+
+It isn't out yet.
+
 ## Found a bug?
 
 [Open an issue](https://github.com/JortanStudios/.github/issues). Tell me your device and what you were doing when it broke. I'll look.
